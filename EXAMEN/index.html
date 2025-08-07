@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poetsen+One&family=Roboto+Condensed:ita" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<title>EXAMEN</title>
+</head>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+
+<script>
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyDE-e9OIBwDP67tGn6MBhibImvAy_hlWIc",
+    authDomain: "examen-b44a3.firebaseapp.com",
+    projectId: "examen-b44a3",
+    storageBucket: "examen-b44a3.firebasestorage.app",
+    messagingSenderId: "649360762112",
+    appId: "1:649360762112:web:acf488a6445c23fe4c7fe5",
+    measurementId: "G-9BS2TE62L8"
+  };
+
+  firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+
+
+
+</script>
+
+<body>
+
+  <div class="crud-container">
+
+    <h1>alumnos</h1>
+    <form id="crud-form">
+      <label for="alumno-nombre">Nombre:</label>
+      <input type="text" id="name" placeholder="Ingrese el nombre del alumno">
+
+      <label for="alumno-apellido">EDAD:</label>
+      <input type="text" id="edad" placeholder="Ingrese el EDAD del alumno">
+
+      <label for="alumno-email">Email:</label>
+      <input type="email" id="email" placeholder="Ingrese el email del alumno">
+
+      <label for="alumno-telefono">CURSO:</label>
+      <input type="tel" id="curso" placeholder="Ingrese el CURSO del alumno">
+
+      <label for="alumno-telefono">SECCION:</label>
+      <input type="tel" id="seccion" placeholder="Ingrese la SECCION del alumno">
+
+      <label for="alumno-telefono">PROMEDIO:</label>
+      <input type="tel" id="promedio" placeholder="Ingrese el PROMEDIO del alumno">
+
+      <button style="background-color: green;" type="submit">Guardar <i class="fas fa-save"></i></button>
+       <button id="cancel" style="background-color: red;" type="button"><i class="fas fa-cancel"></i>Cancelar</button>
+        
+
+      
+    </form>
+
+    <table width="100%">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>EDAD</th>
+          <th>Email</th>
+          <th>CURSO</th>
+          <th>SECCION</th>
+          <th>PROMEDIO</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+
+      <tbody id="alumnos-list">
+        <!-- Aquí se agregarán los alumnos dinámicamente -->
+      </tbody>
+    </table>
+
+
+  </div>
+
+
+  <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
